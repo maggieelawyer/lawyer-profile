@@ -1,0 +1,140 @@
+html {background: #f6f2ef;}
+body {margin: 0;}
+*, *::before, *::after {box-sizing: border-box;}
+.profile-card {width: 100%; max-width: 1040px; margin: 0 auto; padding: 24px; background: #fdfcfb; color: #4d3533; font: 15px/1.6 system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; overflow-wrap: break-word;}
+.profile-title, .profile-group-heading {font-family: Georgia, "Noto Serif TC", "PMingLiU", serif; letter-spacing: -.025em;}
+.profile-group {display: flex; flex-direction: column; gap: 24px;}
+.profile-group-head {margin: 0; display: flex; flex-direction: column; gap: 4px;}
+.profile-group-label {margin: 0; color: #6c6c6c;}
+.profile-closing {margin: 0; color: #6c6c6c;}
+.copy-button {padding: 0 16px; min-height: 32px; border: 1px solid #d3dbe5; border-radius: 4px; background: white; color: #203855; font: inherit; line-height: 1; cursor: pointer;}
+.copy-button:hover {background: #e5edf8;}
+.copy-button-face {display: flex; align-items: center; gap: 8px;}
+.visually-hidden {position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap;}
+@media (min-width: 768px) {.profile-card {padding: 48px;}}
+.wang-page{--wang-ink:#182238;--wang-navy:#203855;--wang-muted:#4e5c70;--wang-paper:#f1f4f9;--wang-rule:#ccd5e2;--wang-accent:#39587f;color:var(--wang-ink);line-height:1.8;font-size:15px}
+.wang-page h3{font-size:17px;font-weight:700;line-height:1.5;margin:0 0 7px}
+.wang-page a:focus-visible,.wang-page button:focus-visible{outline:2px solid #3c669c;outline-offset:3px}
+.wang-nav{display:flex;flex-direction:column;gap:4px;padding:3px 0 12px}
+.wang-nav-name{font-weight:700;font-size:16px;letter-spacing:.08em;color:var(--wang-navy)}
+.wang-nav-links{display:flex;flex-wrap:wrap;column-gap:14px}
+.wang-nav-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--wang-navy);text-decoration:none;font-size:13px;font-weight:600}
+.wang-nav-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.wang-hero{background:radial-gradient(ellipse at 100% 0%,#eff4fb 0,transparent 60%),linear-gradient(145deg,#e5edf8,#cedaeb);display:grid;overflow:hidden;border:1px solid var(--wang-rule);border-top:3px solid var(--wang-accent)}
+.wang-hero-copy{padding:22px 18px 21px;min-width:0}
+.wang-eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:6px;color:var(--wang-navy);font-size:9px;font-weight:700;letter-spacing:.12em;margin-bottom:12px}
+.wang-eyebrow span{display:block;width:12px;border-top:1px solid #7797bd}
+.wang-hero-copy h1{color:var(--wang-ink);margin:0;font-size:clamp(33px,7vw,55px);font-weight:650;letter-spacing:.02em;line-height:1.16}
+.wang-deck{font-size:19px;font-weight:650;line-height:1.5;margin:10px 0 12px;color:var(--wang-navy)}
+.wang-desktop{display:none}
+.wang-intro{font-size:15px;line-height:1.8;margin:0 0 18px;color:#344b65;max-width:31ch}
+.wang-cta{display:inline-flex;min-height:44px;align-items:center;gap:18px;padding:0 15px;color:white;background:#203855;font-weight:600;text-decoration:none}
+.wang-cta:hover{background:#132743}
+.wang-portrait{margin:0;width:100%;border-top:1px solid var(--wang-rule);overflow:hidden;background:#d7e0ed}
+.wang-portrait img{display:block;width:100%;height:auto;aspect-ratio:1.12;object-fit:cover;object-position:50% 26%}
+.wang-section{padding:36px 0 0;scroll-margin-top:18px}
+.wang-section h2,.wang-contact h2{font-size:27px;line-height:1.35;font-weight:650;color:var(--wang-ink);margin:3px 0 16px}
+.wang-practice-grid,.wang-role-grid,.wang-contact-grid{display:grid;gap:13px;grid-template-columns:minmax(0,1fr)}
+.wang-practice{padding:15px 16px 16px;background:var(--wang-paper);border-top:1px solid var(--wang-rule)}
+.wang-index,.wang-year,.wang-meta{color:var(--wang-accent);font-size:12px;font-weight:650;letter-spacing:.05em}
+.wang-practice p,.wang-entry p,.wang-contact p,.wang-feedback p{margin:0;line-height:1.8}
+.wang-note{margin:12px 0 0;color:var(--wang-muted);font-size:13px;line-height:1.7}
+.wang-role{padding:14px 0 5px;border-top:1px solid var(--wang-rule)}
+.wang-role ul{margin:6px 0 0;padding-inline-start:20px}
+.wang-role li{padding-bottom:2px}
+.wang-links{display:flex;flex-wrap:wrap;column-gap:15px;row-gap:0}
+.wang-links a{display:inline-flex;align-items:center;overflow-wrap:anywhere;min-height:44px;color:#284b75;font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.wang-title-list{border-top:1px solid var(--wang-rule);padding:12px 0 0 20px;margin:0}
+.wang-title-list li{padding-bottom:3px}
+.wang-feedback{margin:18px 0 0;padding:17px 16px 8px;background:var(--wang-paper);border-inline-start:3px solid #597eab}
+.wang-contact{margin-top:38px;padding:17px 16px;background:var(--wang-paper);border-top:2px solid #839bb8;scroll-margin-top:18px}
+.wang-contact article{min-width:0}
+.wang-contact .wang-note{font-size:13px;margin-top:13px}
+.wang-mail{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere;color:#284b75;text-underline-offset:3px;text-decoration:underline;max-width:100%;font-weight:650}
+.wang-line{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;min-height:44px;margin-bottom:3px}
+.wang-contact h3{margin:0}
+@media(min-width:680px){
+ .wang-nav{flex-direction:row;justify-content:space-between;align-items:center;padding:2px 0 13px}
+ .wang-nav-links{column-gap:23px}
+ .wang-hero{grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);align-items:stretch}
+ .wang-hero-copy{padding:40px 28px 38px}
+ .wang-eyebrow{font-size:10px;gap:10px;margin-bottom:18px}
+ .wang-eyebrow span{width:18px}
+ .wang-deck{font-size:25px;line-height:1.38;margin:15px 0 16px}
+ .wang-desktop{display:inline}
+ .wang-portrait{position:relative;border-top:0;border-inline-start:1px solid var(--wang-rule)}
+ .wang-portrait img{position:absolute;height:100%;aspect-ratio:auto;object-position:50% 26%}
+ .wang-section{padding-top:52px}
+ .wang-section h2,.wang-contact h2{font-size:31px}
+ .wang-practice-grid,.wang-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+ .wang-role-grid{gap:16px}
+ .wang-role ul{columns:2;column-gap:32px}
+ .wang-role li{break-inside:avoid}
+ .wang-practice{padding:16px 20px 20px}
+ .wang-entry{display:grid;grid-template-columns:70px minmax(0,1fr);gap:17px}
+ .wang-year{padding-top:3px}
+ .wang-feedback{padding:20px 23px 10px}
+ .wang-contact{padding:24px 28px;margin-top:52px}
+}
+@media(min-width:950px){.wang-hero-copy{padding:52px 42px 46px}.wang-intro{max-width:34ch}}
+.wang-nav-name{border-inline-start:2px solid #6381a8;padding-inline-start:10px}
+.wang-hero{background:radial-gradient(ellipse at 81% 4%,#2f5078,transparent 75%),repeating-linear-gradient(118deg,#ffffff07 0 1px,transparent 1px 13px),#102039;border:1px solid #778eac;box-shadow:0 12px 23px #142b4819}
+.wang-hero-copy{position:relative;isolation:isolate;padding:25px 22px 23px}
+.wang-hero-copy::before{content:"";position:absolute;inset:8px;pointer-events:none;border:1px solid #bfd0e76b;z-index:-1}
+.wang-hero-copy::after{content:"";position:absolute;inset:12px;pointer-events:none;border:1px solid #bfd0e735;z-index:-1}
+.wang-eyebrow{color:#d1dff1;font-size:9px;letter-spacing:.075em}
+.wang-eyebrow span{border-top-color:#adc4e3}
+.wang-hero-copy h1{color:#f7faff;font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+.wang-deck{color:#dbe7f9;margin:10px 0 11px;font-weight:650}
+.wang-intro{color:#eef4fd;margin-bottom:15px;font-size:14px}
+.wang-cta{background:#c9daee;color:#122844;min-height:44px;box-shadow:0 3px 9px #070e203d}
+.wang-cta:hover{background:#e0edfc}
+.wang-cta:focus-visible{outline-color:#e7f2ff!important}
+.wang-portrait{position:relative;border-color:#a0b6d0}
+.wang-portrait::after{content:"";position:absolute;inset:8px;border:1px solid #e1ecfac4;pointer-events:none}
+.wang-section h2,.wang-contact h2,.wang-year,.wang-index{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+.wang-practice{background:linear-gradient(140deg,#f6f8fc,#eaf0f8);border-top-color:#92a9c5}
+.wang-index{display:inline-flex;align-items:center;gap:9px;font-size:15px;margin-bottom:5px}
+.wang-index::after{content:"";display:inline-block;width:22px;border-top:1px solid #7e96b3}
+.wang-contact{background:linear-gradient(140deg,#f2f6fc,#e1eaf6);box-shadow:0 9px 19px #192d4a0d}
+@media(min-width:680px){
+ .wang-hero-copy{padding:38px 32px 37px}
+ .wang-hero-copy::before,.wang-portrait::after{inset:11px}
+ .wang-hero-copy::after{inset:15px}
+ .wang-eyebrow{font-size:10px;letter-spacing:.14em}
+ .wang-deck{margin:14px 0 15px}
+ .wang-intro{font-size:15px;margin-bottom:20px}
+}
+@media(min-width:950px){.wang-hero-copy{padding:53px 43px 50px}}
+.wang-contact-grid{gap:18px 24px}
+.wang-open-line{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 13px;background:#203855;color:#f7faff;font-size:14px;font-weight:650;text-decoration:none}
+.wang-open-line:hover{background:#132743}
+.wang-line{margin:5px 0}
+.wang-line button{min-height:44px}
+.wang-address address{margin-top:5px;font-style:normal;line-height:1.75}
+@media(min-width:915px){.wang-contact-grid{grid-template-columns:1.15fr 1fr 1fr}}
+.wang-qr{margin:12px 0 0;width:172px;max-width:100%;text-align:center}
+.wang-qr img{display:block;width:172px;height:auto;max-width:100%;background:#fff}
+.wang-qr figcaption{margin-top:5px;color:var(--wang-muted);font-size:12px}
+.wang-nav{flex-direction:row;justify-content:space-between;align-items:center;min-height:44px;gap:10px}
+.wang-profile-label{font-size:12px;color:var(--wang-muted);letter-spacing:.1em}
+.wang-actions{display:flex;flex-wrap:wrap;gap:8px}
+.wang-actions .wang-cta{gap:6px;padding-inline:12px;font-size:14px;max-width:100%;min-width:0;overflow-wrap:anywhere}
+.wang-actions .wang-cta-line{background:transparent;border:1px solid #adc4e3;color:#e9f2ff;box-shadow:none}
+.wang-actions .wang-cta-line:hover{background:#ffffff18}
+.wang-address-break{display:none}
+.wang-address address span{white-space:nowrap}
+@media(min-width:915px){.wang-address-break{display:inline}}
+.wang-contact .wang-contact-callout{margin:20px 0 0;padding:15px 14px;border-top:1px solid #839bb8;background:#f6f9fd;color:#203855;font-size:clamp(21px,3vw,29px);font-weight:700;line-height:1.5;text-align:center;text-wrap:balance}
+@media(min-width:680px){.wang-contact .wang-contact-callout{margin-top:24px;padding:18px 20px}}
+.wang-teaching-intro{margin:0 0 16px;color:var(--wang-ink);line-height:1.8;max-width:66ch}
+.wang-course-examples{margin:18px 0 0;padding:12px 0 0;border-top:1px solid var(--wang-rule)}
+.wang-course-examples h3{margin:0 0 5px}
+.wang-course-examples ul{margin:0;padding-inline-start:20px}
+.wang-course-examples li{padding-bottom:3px}
+@media (max-width: 355px) {
+  .wang-actions .wang-cta:first-child, .wang-contact .wang-mail {font-size: 13px;}
+}
+@media (max-width: 355px) {
+  .wang-actions .wang-cta:first-child {padding-inline: 8px; font-size: 12px;}
+}
